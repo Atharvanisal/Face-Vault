@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Database (auto-created at runtime)
+data/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Build/deploy scripts (local only)
+deploy.bat
+start.bat
+
+# NeDB database files
+*.db/
+
+# FaceVault build output
+facevault/
